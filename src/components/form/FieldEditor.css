@@ -1,0 +1,121 @@
+.field-editor {
+  padding: var(--space-md) var(--space-lg);
+  margin-bottom: var(--space-md);
+  transition: all var(--transition-base);
+}
+
+.field-editor:hover {
+  border-color: rgba(108, 92, 231, 0.3);
+}
+
+.field-editor-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-md);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.field-editor-drag {
+  cursor: grab;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+  transition: color var(--transition-fast);
+}
+
+.field-editor-drag:hover {
+  color: var(--color-text-secondary);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.field-editor-type-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-primary-light);
+  background: rgba(108, 92, 231, 0.1);
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+}
+
+.field-editor-type-icon {
+  font-size: var(--text-sm);
+}
+
+.field-editor-right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-left: auto;
+}
+
+.field-editor-delete {
+  color: var(--color-text-muted);
+}
+
+.field-editor-delete:hover {
+  color: var(--color-danger) !important;
+}
+
+.field-editor-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.field-editor-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.field-editor-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.field-editor-label-sm {
+  font-size: var(--text-xs);
+  color: var(--color-text-muted);
+}
+
+.field-editor-options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.field-editor-option-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.field-editor-option-bullet {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  width: 20px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.field-editor-option-row input {
+  flex: 1;
+  padding: 0.45rem 0.7rem;
+  font-size: var(--text-sm);
+}
+
+.field-editor-add-option {
+  font-size: var(--text-xs);
+  padding: 0.35rem 0.8rem;
+  align-self: flex-start;
+}
